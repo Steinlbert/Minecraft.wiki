@@ -1,1 +1,1 @@
-Welcome to the Minecraft wiki!
+Welcome to my Plugins page!
