@@ -7,7 +7,7 @@ I list some of them:
 *Private Türen kisten und trapdors
 *Anpassbare Eroberungen
 
-## Commands zu Stadterstellung
+## Commands zu Stadterstellung (needed permission Admin)
   **corilia-new-city**  usage: /<command> <city> - description: Erstellt eine neue Stadt
 
   **corilia-config**   usage: /<command> - description: Zeigt die Konfiguration der Städte
@@ -20,7 +20,7 @@ I list some of them:
 
   **corilia-remove-city**  usage: /<command> <city> -  description: Entfernt eine Stadt
 
-## Commands für Homes
+## Commands für Homes (all can use)
   **home**  usage: /<command> [home] - description: Teleportiert zu einem Home
 
   **set-home**  usage: /<command> <home> - description: Setzt ein Home
@@ -29,30 +29,144 @@ I list some of them:
 
   **list-homes**  usage: /<command> - description: Listet alle Homes
 
-  **back **  usage: /<command> -  description: Teleportiert zurück zur letzten Position
+  **back**  usage: /<command> -  description: Teleportiert zurück zur letzten Position
  
-## Commands für Private Chests
- **private  **usage: /<command> remove <player/all> | /<command> add <player> |
+## Commands für Private Chests (all can use)
+ **private** usage: /<command> remove <player/all> | /<command> add <player> |
 
-## Commands für Eroberungen
+## Commands für Eroberungen (needed permission Admin)
   **conquest**  usage: /<command> <city> <on|off> | /<command> add-attacker <player> | /<command> add-defender <player> | /<command> remove-attacker <player> | /<command> remove-defender <player> | /<command> list-teams -description: Verwaltet Eroberungen
 
 
 ## Bilder
 
+Chest locked from a other player.
 
-<img width="849" height="128" alt="grafik" src="https://github.com/user-attachments/assets/c1dcdab7-bcba-48c6-b771-45de27809d67" />
-<img width="1200" height="212" alt="grafik" src="https://github.com/user-attachments/assets/8514452e-fc7f-4dd3-9234-631a73326623" />
-<img width="808" height="123" alt="grafik" src="https://github.com/user-attachments/assets/cf761efd-9b3f-41cc-83e1-a13dcdd284b0" />
-<img width="1328" height="267" alt="grafik" src="https://github.com/user-attachments/assets/fe4a6136-5f1c-408f-af03-a601406236d4" />
-<img width="616" height="171" alt="grafik" src="https://github.com/user-attachments/assets/2245e994-0ced-445a-811a-dba09e630a60" />
-<img width="1699" height="808" alt="grafik" src="https://github.com/user-attachments/assets/25353eca-27c3-4f57-976c-bbbf2400e19d" />
-<img width="696" height="320" alt="grafik" src="https://github.com/user-attachments/assets/114401ec-7c36-451b-8801-e7be40fafc2e" />
-<img width="698" height="125" alt="grafik" src="https://github.com/user-attachments/assets/ad4fb24e-a031-47fe-a59f-bd757f5937da" />
-<img width="904" height="384" alt="grafik" src="https://github.com/user-attachments/assets/352b7ee4-862b-4c6c-b9b8-af0628f0887b" />
-<img width="786" height="142" alt="grafik" src="https://github.com/user-attachments/assets/577d2eca-b492-4d98-b286-14433883ad1c" />
-<img width="940" height="439" alt="grafik" src="https://github.com/user-attachments/assets/738c7b4e-bc68-43de-8bb2-e50364ab79db" />
+<img width="709" height="482" alt="grafik" src="https://github.com/user-attachments/assets/e5a2f46a-a7aa-49cc-8cdc-8b659b6409df" />
 
-<img width="1920" height="1017" alt="2025-10-28_18 03 55" src="https://github.com/user-attachments/assets/99162520-9a9c-454c-a124-0d39a8d06d84" />
+Chest locked where you the Player add another Player
+
+<img width="710" height="437" alt="grafik" src="https://github.com/user-attachments/assets/e767ea95-4302-4182-b580-170c28129b2d" />
+
+Trying to build or break Blocks in a City where you not a member
+
+<img width="696" height="342" alt="grafik" src="https://github.com/user-attachments/assets/a73a8110-65c4-4bc6-b6fb-20d3e0a9bcfc" />
+
+Starting a Conquest
+
+<img width="803" height="148" alt="grafik" src="https://github.com/user-attachments/assets/16298fbd-8a0f-4773-b2ab-60aa191de423" />
+
+Adding a Player for Preparation Conquest (add-attacker / add-defender)
+
+<img width="885" height="266" alt="grafik" src="https://github.com/user-attachments/assets/fa2d5901-583b-4713-9309-f85b1140d90f" />
+
+After a Death in a conquest (no one can join except Admin as spectator)
+
+<img width="674" height="195" alt="grafik" src="https://github.com/user-attachments/assets/b04107ec-a070-4917-bffd-4c5aa552c708" />
+
+Scorebord for Conquest (200 blocks = all portection disabeld! - <you can modify in config>)
+
+<img width="280" height="150" alt="grafik" src="https://github.com/user-attachments/assets/d9804c3b-92c2-4928-b45f-eca083bf055e" />
+
+Config data
+
+<img width="641" height="163" alt="grafik" src="https://github.com/user-attachments/assets/38214c71-fd64-4be7-bfdc-007f4cad3f5c" />
+
+server reload
+
+<img width="764" height="100" alt="grafik" src="https://github.com/user-attachments/assets/8a56cee4-7696-4520-8b69-bc24e8aed04b" />
+
+## Exampel configs:
+
+### chests.yml
+
+settings:
+  Enabled: 'on'
+  Shulker?: -off
+  players:
+    Steinlbert: all
+    Steinlbert_remove: all
+    Steinlbert_add: '0'
+chests:
+  world,-34,67,-39:
+    Steinlbert: owner
+  world,-33,67,-36:
+    Fred: owner
+  world,-18,71,-44:
+    Fred: owner
+  Fred: '0'
+  world,-22,64,-52:
+    Fred: owner
+  world,-20,64,-52:
+    Fred: owner
+  world,-20,63,-52:
+    Steinlbert: owner
+    TestSteinlbert: access
+  world,-77,66,-16:
+    TestSteinlbert: access
+  world,-81,66,-14:
+    Fred: owner
+  world,-81,66,-12:
+    Steinlbert: owner
+  world,-84,66,-14:
+    Steinlbert: owner
+  world,-85,66,-14:
+    Steinlbert: owner
+players: {}
+
+### city.yml
+
+Test-stadt:
+  LocX: -22
+  LocY: 81
+  LocZ: -97
+  Spieler: {}
+  radius: 50
+
+### combat.yml
+
+combatlog: ''
+enabled: 'true'
+time-seconds: 40
+
+### conquest.yml
+
+conquest:
+  settings:
+    conquest-set: 'off'
+    boarder-size: 777
+    boarder-shrinking-rate: 50
+    death-spectator: 'off'
+    protection-shrinking-time: 11
+    protection-shrinking-amount: 10
+    conquest-radius: 0
+    conquest-in-progress: false
+    active-cities:
+      city1:
+        name: Test-stadt
+        centerX: -22
+        centerZ: -97
+        world: world
+conquest-attacker:
+  Steinlbert: Steinlbert
+conquest-defender:
+  SteinlbertTest: SteinlbertTest
+
+### homes.yml
+
+Homes:
+  settings:
+    allowed homes: 3
+  Steinlbert:
+    Kisten-test:
+      x: -84.39430020154064
+      y: 68.0
+      z: -6.21283767255682
+      world: world
+
+
+
+
+
 
 
