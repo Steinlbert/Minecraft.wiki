@@ -22,13 +22,17 @@ I list some of them:
 
 ## Commands für Homes
   **home**  usage: /<command> [home] - description: Teleportiert zu einem Home
+
   **set-home**  usage: /<command> <home> - description: Setzt ein Home
+
   **remove-home**  usage: /<command> <home>-  description: Entfernt ein Home
+
   **list-homes**  usage: /<command> - description: Listet alle Homes
+
   **back **  usage: /<command> -  description: Teleportiert zurück zur letzten Position
  
 ## Commands für Private Chests
- **private  **usage: /<command> description: Macht eine Truhe privat
+ **private  **usage: /<command> remove <player/all> | /<command> add <player> |
 
 ## Commands für Eroberungen
   **conquest**  usage: /<command> <city> <on|off> | /<command> add-attacker <player> | /<command> add-defender <player> | /<command> remove-attacker <player> | /<command> remove-defender <player> | /<command> list-teams -description: Verwaltet Eroberungen
