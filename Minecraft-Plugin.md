@@ -49,6 +49,6 @@ I list some of them:
 <img width="786" height="142" alt="grafik" src="https://github.com/user-attachments/assets/577d2eca-b492-4d98-b286-14433883ad1c" />
 <img width="940" height="439" alt="grafik" src="https://github.com/user-attachments/assets/738c7b4e-bc68-43de-8bb2-e50364ab79db" />
 
-
+<img width="1920" height="1017" alt="2025-10-28_18 03 55" src="https://github.com/user-attachments/assets/99162520-9a9c-454c-a124-0d39a8d06d84" />
 
 
