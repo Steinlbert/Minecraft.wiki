@@ -7,6 +7,11 @@ I list some of them:
 *Private Türen kisten und trapdors
 *Anpassbare Eroberungen
 
+versions:
+1.21.1
+1.21.8 (possibly later versions to but not testet)
+https://github.com/Steinlbert/Minecraft/tree/main/selfmade
+
 ## Commands zu Stadterstellung (needed permission Admin)
   **corilia-new-city**  usage: /<command> <city> - description: Erstellt eine neue Stadt
 
