@@ -1,14 +1,18 @@
 Welcome to my Plugins page!
-My Plugin:
+## My Plugin
 
-Corilia:
+### Corilia
+
 https://github.com/Steinlbert/Minecraft/wiki/Corilia-Plugin
 
-Minerim
+### Minerim
+
 in work
 
-Xp-unlocks
+### Xp-unlocks
+
 in work
 
-Angelschein
+### Angelschein
+
 in work
