@@ -8,8 +8,9 @@ I list some of them:
 *Anpassbare Eroberungen
 
 versions:
-1.21.1
-1.21.8 (possibly later versions to but not testet)
+1.21.1 --Spigot
+1.21.8 (possibly later versions also should work, but not testet) --Spigot
+
 https://github.com/Steinlbert/Minecraft/tree/main/selfmade
 
 ## Commands zu Stadterstellung (needed permission Admin)
