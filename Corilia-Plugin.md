@@ -170,9 +170,19 @@ Homes:
       z: -6.21283767255682
       world: world
 
+## Bug Report
+
+Feel free to report Bugs some testing is still needed to finish this job..
+
+Bugs report klick on the Tab <Issues>.
+
+<img width="887" height="178" alt="grafik" src="https://github.com/user-attachments/assets/12b11093-ad96-474a-b0b1-e9d322c9e643" />
 
 
 
+Please share you Logs from the server otherwise debuging is really nearly impossible \minecraft\testserver\logs
+Exampel-log:
 
+[latest.log](https://github.com/user-attachments/files/23239972/latest.log)
 
 
