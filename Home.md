@@ -5,7 +5,7 @@ Welcome to my Plugins page!
 
 https://github.com/Steinlbert/Minecraft/wiki/Corilia-Plugin
 
-### Minerim
+### Roleplay-jobs (Minerim)
 
 in work
 
